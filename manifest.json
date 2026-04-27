@@ -1,0 +1,15 @@
+{
+  "name": "Katyayini Print Solutions",
+  "short_name": "KPS",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0B4F6C",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
